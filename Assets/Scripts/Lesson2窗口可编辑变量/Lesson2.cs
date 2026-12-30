@@ -59,5 +59,6 @@ public class Lesson2 : MonoBehaviour
     //[TextArea(a,b)]默认显示a行,最多b行,超过b行显示滚动条
     //[ContextMenuItem("显示按钮名","方法名")]为变量绑定快捷方法
     //[ContextMenu("显示测试方法名")]为方法添加特性能在inspector中执行
+    public int TestGit;
 
 }
