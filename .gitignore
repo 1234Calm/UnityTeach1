@@ -1,0 +1,113 @@
+# Unity project root. Based on https://github.com/github/gitignore/blob/main/Unity.gitignore
+# Keep Assets (including .meta), Packages and ProjectSettings under version control.
+
+# Unity caches, local settings and diagnostics
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+/UIElementsSchema/
+.utmp/
+*.log
+*.tmp
+sysinfo.txt
+mono_crash.*
+.dirstamp
+tmpinst-dir.stamp
+crashlytics-build.properties
+
+# Build output and debug symbols
+/[Bb]uild/
+/[Bb]uilds/
+/[Bb]in/
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*_BurstDebugInformation_DoNotShip/
+*.apk
+*.aab
+*.obb
+*.app
+*.unitypackage
+*.unitypackage.meta
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+
+# Visual Studio, VS Code, Rider and other IDEs
+.vs/
+/.vscode/
+.idea/
+.consulo/
+.gradle/
+ExportedObj/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.DotSettings.user
+*.pidb
+*.pidb.meta
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Recovery data, backups and generated import caches
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
+/[Aa]ssets/[Ss]ceneDependencyCache*
+/[Aa]ssets/**/*.blend1
+/[Aa]ssets/**/*.blend1.meta
+/[Aa]ssets/**/TDImportCache/
+/[Aa]ssets/**/TDImportCache.meta
+
+# Addressables and Android build intermediates
+/[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin
+/[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin.meta
+/[Aa]ssets/AddressableAssetsData/link.xml
+/[Aa]ssets/AddressableAssetsData/link.xml.meta
+/[Aa]ssets/Addressables_Temp/
+/[Aa]ssets/Addressables_Temp.meta
+/[Aa]ssets/StreamingAssets/aa/
+/[Aa]ssets/StreamingAssets/aa.meta
+/ServerData/
+/[Aa]ssets/GeneratedLocalRepo/
+/[Aa]ssets/GeneratedLocalRepo.meta
+/[Aa]ssets/Plugins/Android/**/*.gradle.backup*
+/[Aa]ssets/Plugins/Android/**/local.properties
+
+# Unity test runs and Visual Scripting caches
+/[Aa]ssets/Resources/PerformanceTestRunInfo.json
+/[Aa]ssets/Resources/PerformanceTestRunInfo.json.meta
+/[Aa]ssets/Resources/PerformanceTestRunSettings.json
+/[Aa]ssets/Resources/PerformanceTestRunSettings.json.meta
+/[Aa]ssets/InitTestScene*.unity
+/[Aa]ssets/InitTestScene*.unity.meta
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers/
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
+
+# Local credentials, signing keys and OS metadata
+.env
+.env.*
+!.env.example
+*.keystore
+*.keystore.meta
+*.jks
+*.jks.meta
+*.p12
+*.p12.meta
+*.pfx
+*.pfx.meta
+.DS_Store
+Thumbs.db
+Desktop.ini
